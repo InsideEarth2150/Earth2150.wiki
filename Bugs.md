@@ -5,13 +5,13 @@
 
 **Fix:** under setup, select and ensure "intro" is enabled, this "should" make the game run in full screen.
 
-## Mouse Cursor Issues - #downloads
+## Mouse Cursor Issues
 **Description:** Some players experience mouse cursor jitter/jumping/lag issues.
 
 **Workarounds:** 
 
 1. Install the Mouse Fix found in the downloads channel.
-1. install an alternative Graphics mode like WineD3D or 3Dfx, see the downloads channel for options
+1. install an alternative Graphics mode like WineD3D or 3Dfx, see the [downloads](https://github.com/lnsideEarth2150/Earth2150/wiki/Downloads) channel for options
 
 ## F1 Game Crashes
 **Description:** Players trying to run the game in a 16:19 aspect ratio (IE 1080p) suffer from game crashes when pressing F1 in game to access to construction menu.

@@ -1,30 +1,30 @@
 # Here is a record of known game bugs and possible fix's or workarounds;
 
 ## Full Screen / Window Mode Issues
-Description: A player finds the game running in window mode when full screen is selected in setup.
+**Description:** A player finds the game running in window mode when full screen is selected in setup.
 
-Fix: under setup, select and ensure "intro" is enabled, this "should" make the game run in full screen.
+**Fix:** under setup, select and ensure "intro" is enabled, this "should" make the game run in full screen.
 
 ## Mouse Cursor Issues - #downloads
-Description: Some players experience mouse cursor jitter/jumping/lag issues.
+**Description:** Some players experience mouse cursor jitter/jumping/lag issues.
 
-Workarounds: 
+**Workarounds:** 
 
 1. Install the Mouse Fix found in the downloads channel.
+1. install an alternative Graphics mode like WineD3D or 3Dfx, see the downloads channel for options
 
-2. install an alternative Graphics mode like WineD3D or 3Dfx, see the downloads channel for options
-
-F1 Game Crashes
+## F1 Game Crashes
 Description: Players trying to run the game in a 16:19 aspect ratio (IE 1080p) suffer from game crashes when pressing F1 in game to access to construction menu.
 
-Workarounds: 
+**Workarounds: **
 1. Run the game in a non 16:9 aspect ratio such as 4:3 or 16:10, see here for aspect ratio options (<https://en.wikipedia.org/wiki/Computer_display_standard#XGA>).
 
 2. install an alternative Graphics mode like WineD3D or 3Dfx, see the downloads channel for options
-General Game Crashing
-Description: Players sometimes have random situations where the game loads or even fails to load.
 
-Fix: these have often been resolved through adding the game executable to DEP (Data Execution Prevention).
+## General Game Crashing
+**Description:** Players sometimes have random situations where the game loads or even fails to load.
+
+**Fix:** these have often been resolved through adding the game executable to DEP (Data Execution Prevention).
 
 *Process - Open "Computer" then right click -> Properties -> System Protection -> Advanced -> Performance -> Data Execution Prevention then "Add" the executable for the game. Not the shortcut but the .exe file.
 ﻿

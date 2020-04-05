@@ -1,6 +1,6 @@
 [![Earth 2150](https://cdn.discordapp.com/attachments/679708723433963564/679711459504291850/0f17ea021a7be1d1af5ddbdadfddf99a70b1ebdf.png)](https://discord.gg/yxtzdUZ)
 
-## General server rules
+## General Server Rules
 
 * No blank nicknames.
 * No inappropriate nicknames.
@@ -20,7 +20,7 @@
 * No inviting unofficial bots.
 * No bugs, exploits, glitches, hacks, bugs, etc.
 
-## Text chat rules
+## Text Chat Rules
 
 * No questioning the mods.
 * No @mentioning the mods.
@@ -78,7 +78,7 @@
 * No channel hopping.
 * No offtopic/use the right text channel for the topic you wish to discuss.
 
-## Voice chat rules
+## Voice Chat Rules
 
 * No voice chat channel hopping.
 * No annoying, loud or high pitch noises.
@@ -87,7 +87,7 @@
 * Moderators reserve the right to disconnect you from a voice channel if your sound quality is poor.
 * Moderators reserve the right to disconnect, mute, deafen, or move members to and from voice channels.
 
-## Bot specific rules
+## Bot Specific Rules
 
 * No command spam.
 * No macros.

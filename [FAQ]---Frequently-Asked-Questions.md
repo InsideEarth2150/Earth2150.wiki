@@ -6,6 +6,7 @@
 
 # Online Play
 **Question:** What methods are used to play in Multiplayer?
+
 **Answer:**
 **[Game Ranger]**
 - [GameRanger](https://www.gameranger.com/) is the most use method for online multiplayer gameplay.

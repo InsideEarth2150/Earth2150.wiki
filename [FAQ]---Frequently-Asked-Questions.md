@@ -30,7 +30,7 @@ If you do have a troublesome router, you can fix the problem by configuring the 
 # Multiplayer - EarthNet/MoonNet Ports 
 **Question:** What ports need to be opened/forwarded to play on EarthNet/MoonNet?
 
-**Answer:** UDP 2300 - 2400 UDP & 47624
+**Answer:** UDP 2300 - 2400 & UDP 47624
 
 # Port Forwarding
 **Question:** How do i open/forward ports on my router?

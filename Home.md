@@ -1,1 +1,7 @@
 Welcome to the Earth2150 wiki!
+
+>> [Server Rules](https://github.com/lnsideEarth2150/Earth2150/wiki/Rules)
+>> [Websites](https://github.com/lnsideEarth2150/Earth2150/wiki/Websites)
+>> [FAQ](https://github.com/lnsideEarth2150/Earth2150/wiki/%5BFAQ%5D---Frequently-Asked-Questions)
+>> [Bugs](https://github.com/lnsideEarth2150/Earth2150/wiki/Bugs)
+>> [Downloads](https://github.com/lnsideEarth2150/Earth2150/wiki/Downloads)

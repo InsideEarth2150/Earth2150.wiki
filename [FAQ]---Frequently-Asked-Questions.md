@@ -32,10 +32,10 @@ If you do have a troublesome router, you can fix the problem by configuring the 
 
 **Answer:** UDP 2300 - 2400 UDP & 47624
 
-# Port Forwarding - https://portforward.com/router.htm
+# Port Forwarding
 **Question:** How do i open/forward ports on my router?
 
-**Answer:** See the following How-To Guide linked above
+**Answer:** Click [Here](https://portforward.com/router.htm) and search for your router make/model for the relevant How-To Guide.
 
 # In-Game Videos
 **Question:** Ingame Vidoes do not display/run, how do i fix this?

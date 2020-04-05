@@ -9,12 +9,11 @@
 **Question:** What methods are used to play in Multiplayer?
 
 **Answer:**
-
-**[Game Ranger]**
+1. **[Game Ranger]**
 - [GameRanger](https://www.gameranger.com/) is the most use method for online multiplayer gameplay.
 If you do have a troublesome router, you can fix the problem by configuring the router to enable Universal Plug and Play (UPnP), or manually do port forwarding for UDP port 16000.
 
-**[EarthNet/MoonNet]** - _CURRENTLY BROKEN!_
+1. **[EarthNet/MoonNet]** - _CURRENTLY BROKEN!_
 - EarthNet/MoonNet is still used by some but predominantly most use GameRanger due its simplified use and the need to not forward ports on most recent routers.
 
 # Game Ranger - Doesn’t see the Steam install

@@ -27,7 +27,7 @@
 
 ## [Mouse Cursor Fix](https://1drv.ms/u/s!Ajzl8qm2fVDyjUvtuJ_R0dybxdv1?e=4Xaewu)
 
-## [Earth 2150 Information Gathering Script](https://1drv.ms/u/s!Ajzl8qm2fVDy6yqvTXCIFvmrqvkB?e=NBOKfO)
+## [Earth 2150 Information Gathering Script](https://1drv.ms/u/s!Ajzl8qm2fVDy6ytflr-30aib-Hwg?e=wjaKQP)
 
 ## [All Files](https://1drv.ms/u/s!Ajzl8qm2fVDyZ-2y5CFvMsOyDsk?e=sM5fcO)
 ﻿

@@ -1,3 +1,7 @@
+[![Discord](https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg)](https://discordapp.com/)
+
+# Earth 2150 Discord Server Rules
+
 ## General server rules
 
 * No blank nicknames.

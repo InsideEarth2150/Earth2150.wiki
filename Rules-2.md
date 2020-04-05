@@ -1,4 +1,4 @@
-PWNED Discord Global Rules:
+Earth 2150 - Discord Server Rules:
 ========================
 
 1. Be respectful to all (optional).
@@ -15,7 +15,7 @@ Text Channel Rules:
 2. Spam or chats with bots are to be held in the #bots.
 3. Political discussions are to be held in the #politcs channel.
 4. Tech related discussions can be found in #devnull
-5. Any questions you may have in regards to PWNED or events are to be asked in #howdoi
+5. Any questions you may have in regards to InsideEarth or events are to be asked in #howdoi
 6. Do not spam moderators/admins. It's a good way to piss of the wrong person and get yourself banned.
 
 Voice Channel Rules:
@@ -26,10 +26,10 @@ Voice Channel Rules:
 3. Reduce the amount of background noise, if possible. Resort to push to talk in your settings to reduce the issue.
 4. You may be removed if sound quality is poor to other members.
 
-PWNED Discord Terms of Use:
+Discord Terms of Use:
 ========================
 
-* Every Discord channel under PWNED will be held to the above rules. These rules are subject to change at anytime that the admins see fit.
+* Every Discord channel under Earth 2150 will be held to the above rules. These rules are subject to change at anytime that the admins see fit.
 * By using any of our channels by any means (text, voice, memes) you are agreeing to follow the aforementioned rules.
 * Users who do not follow the Discord Rules will face disciplinary actions.
 * Should you feel that you were punished or banned unfairly, you should reflect on what you have done, consider changing you ways, meditate on a mountain, and seek guidance from the local monks. Only then, should you contact an admin for reinstatement.

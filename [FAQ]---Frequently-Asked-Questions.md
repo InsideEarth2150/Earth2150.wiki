@@ -1,11 +1,11 @@
-# Multiplayer Game Versions
+## Multiplayer Game Versions
 **Question:** What game versions are still played?
 
 **Answer:** The below defines the versions played;
 1. The Moon Project [TMP] = v2.2
 1. Lost Souls [LS] = v2.1.9.9 + OPX
 
-# Online Play
+## Online Play
 **Question:** What methods are used to play in Multiplayer?
 
 **Answer:**
@@ -16,7 +16,7 @@ If you do have a troublesome router, you can fix the problem by configuring the 
 1. **[EarthNet/MoonNet]** - _CURRENTLY BROKEN!_
    1. EarthNet/MoonNet is still used by some but predominantly most use GameRanger due its simplified use and the need to not forward ports on most recent routers.
 
-# Game Ranger - Doesn’t see the Steam install
+## Game Ranger - Doesn’t see the Steam install
 **Question:** I can't map gameranger to my install of Earth2150, why?
 
 **Answer:** To enable GameRanger to see TMP or LS from Steam, you must first move the Game Executable outside of the steam folder structure, if GR is still unable to see the game then COPY the entire game folder to a location outside of the steam folder structure (IE Desktop), however make sure you have fully patched to v2.2 before doing so.

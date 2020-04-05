@@ -2,6 +2,8 @@
 
 ## General Server Rules
 
+* This servers preferred language is English, however we are diverse and accept other languages being spoken.
+* No Smurf Accounts (Primary Accounts used Only!)
 * No blank nicknames.
 * No inappropriate nicknames.
 * No sexually explicit nicknames.
@@ -12,21 +14,25 @@
 * No sexually explicit profile pictures.
 * No offensive profile pictures.
 * No membership granted to minors (under 18 years).
-* Moderators reserve the right to change nicknames.
-* Moderators reserve the right to use their own discretion regardless of any rule.
 * No exploiting loopholes in the rules (please report them).
 * No DMing other members of the server.
 * Rules apply to DMing other members of the server.
 * No inviting unofficial bots.
 * No bugs, exploits, glitches, hacks, bugs, etc.
+* No self promotion or advertising.
+* Keep content family friendly
+* Moderators reserve the right to change nicknames.
+* Moderators reserve the right to use their own discretion regardless of any rule.
 
 ## Text Chat Rules
 
+* Don't be racist or discriminative and no hatred or disrespect
+* Don't be toxic
+* Don't bully or trash talk others
+* No channels spamming and or in private messages.
 * No questioning the mods.
-* No @mentioning the mods.
 * No asking to be granted roles/moderator roles.
 * @mention the moderators for support.
-* Contact the moderators under #channel for support.
 * No @everyone/@here mentioning without permission.
 * No @mentioning spam.
 * No sexually explicit content.
@@ -62,24 +68,17 @@
 * No overusing reactions.
 * No external emojis.
 * Keep conversations in English.
-* Use #channel for conversations in another/other language(s).
-* Moderators reserve the right to delete any post.
-* Moderators reserve the right to edit any post.
 * No advertisement.
 * No advertisement without permission.
-* No links.
 * No linking to other servers.
-* No memes.
-* No pictures.
-* No gifs.
-* No bot commands.
-* Bot commands only under #channel.
-* List of allowed bot commands:
 * No channel hopping.
 * No offtopic/use the right text channel for the topic you wish to discuss.
+* Moderators reserve the right to delete any post.
+* Moderators reserve the right to edit any post.
 
 ## Voice Chat Rules
 
+* Don't mic spam
 * No voice chat channel hopping.
 * No annoying, loud or high pitch noises.
 * Reduce the amount of background noise, if possible.

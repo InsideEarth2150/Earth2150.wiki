@@ -3,19 +3,19 @@ Question: What game versions are still played?
 
 Answer: The below defines the versions played;
 
-• The Moon Project [TMP] = v2.2
-• Lost Souls [LS] = v2.1.9.9 + OPX
+1. The Moon Project [TMP] = v2.2
+1. Lost Souls [LS] = v2.1.9.9 + OPX
 
 
-## Online Play - http://www.gameranger.com/
+## Online Play
 Question: What methods are used to play in Multiplayer?
 
 Answer:
 [Game Ranger]
-• GameRanger is the most use method for online multiplayer gameplay.
+• [GameRanger](https://www.gameranger.com/) is the most use method for online multiplayer gameplay.
 If you do have a troublesome router, you can fix the problem by configuring the router to enable Universal Plug and Play (UPnP), or manually do port forwarding for UDP port 16000.
 
-[EarthNet/MoonNet] - CURRENTLY BROKEN!
+[EarthNet/MoonNet] - **CURRENTLY BROKEN!**
 • EathNet/MoonNet is still used by some but predominantly most use GameRanger due its simplified use and the need to not forward ports on most recent routers.
 
 

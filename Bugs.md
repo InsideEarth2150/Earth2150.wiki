@@ -17,7 +17,7 @@
 **Description:** Players trying to run the game in a 16:19 aspect ratio (IE 1080p) suffer from game crashes when pressing F1 in game to access to construction menu.
 
 **Workarounds:**
-1. Run the game in a non 16:9 aspect ratio such as 4:3 or 16:10, see here for aspect ratio options (<https://en.wikipedia.org/wiki/Computer_display_standard#XGA>).
+1. Run the game in a non 16:9 aspect ratio such as 4:3 or 16:10, click [here](https://en.wikipedia.org/wiki/Computer_display_standard#XGA) for aspect ratio options.
 
 2. install an alternative Graphics mode like WineD3D or 3Dfx, see the downloads channel for options
 

@@ -49,4 +49,4 @@ If you do have a troublesome router, you can fix the problem by configuring the 
 ## Multiplayer - Cannot Connect to Multiplayer Game or EarthNet/MoonNet
 **Question:** I dont seem to be able to connect to multiplayer games or EarthNet/MoonNet?
 
-**Answer:** Ensure Direct Play is installed and enabled by going into Settings > Programs & Features > Turn Windows Features on and off > Legacy Components *>* DirectPlay
+**Answer:** Ensure Direct Play is installed and enabled by going into Settings **>** Programs & Features **>** Turn Windows Features on and off **>** Legacy Components **>** DirectPlay

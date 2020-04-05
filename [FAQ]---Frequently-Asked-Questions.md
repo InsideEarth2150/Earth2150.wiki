@@ -1,4 +1,4 @@
-## Multiplayer Game Versions - #downloads
+# Multiplayer Game Versions
 Question: What game versions are still played?
 
 Answer: The below defines the versions played;
@@ -7,7 +7,7 @@ Answer: The below defines the versions played;
 1. Lost Souls [LS] = v2.1.9.9 + OPX
 
 
-## Online Play
+# Online Play
 Question: What methods are used to play in Multiplayer?
 
 Answer:

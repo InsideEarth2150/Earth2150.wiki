@@ -1,3 +1,7 @@
+## General Rules 
+_These rules are applied to all games_
+ - No map glitching
+
 ## No Rules
 
 General
@@ -10,7 +14,6 @@ Race Specific
  - LC = No Limits
  - UCS = No Limits
  - ED = No Limits
-
 
 ## No Air
 
@@ -25,9 +28,17 @@ Race Specific
  - UCS = No Limits
  - ED = No Limits
 
-
 ## No Rushing
 
 As the title suggests, no rushing of the enemy player/team within the first 7 minutes of play.
 
 This can be applied to any other rule.
+
+## No MDW
+
+As the title suggests, no MDW
+
+
+## No Turtling
+
+As the title suggests, no Turtling

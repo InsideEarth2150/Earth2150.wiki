@@ -39,7 +39,7 @@ If you do have a troublesome router, you can fix the problem by configuring the 
 ## In-Game Videos
 **Question:** Ingame Vidoes do not display/run, how do i fix this?
 
-**Answer:** You need to install the K-Lite Codec Pack to enable vidoes to play within game
+**Answer:** You need to install the [K-Lite Codec Pack](https://www.codecguide.com/download_kl.htm) to enable vidoes to play within game
 
 ## Earth 2170 
 **Question:** I heard that Earth 2170 was in development by the community, is this true?
@@ -49,4 +49,4 @@ If you do have a troublesome router, you can fix the problem by configuring the 
 ## Multiplayer - Cannot Connect to Multiplayer Game or EarthNet/MoonNet
 **Question:** I dont seem to be able to connect to multiplayer games or EarthNet/MoonNet?
 
-**Answer:** Ensure Direct Play is installed and enabled by going into Settings > Programs & Features > Turn Windows Features on and off > Legacy Components > DirectPlay
+**Answer:** Ensure Direct Play is installed and enabled by going into Settings > Programs & Features > Turn Windows Features on and off > Legacy Components *>* DirectPlay

@@ -1,5 +1,6 @@
 ## General Rules 
 _These rules are applied to all games_
+ - No Smurfing
  - No map glitching
 
 ## No Rules
